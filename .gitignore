@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+*.keras
+*.h5
+*.pem
+*.key
+*.zip
+*.log
+.env.*
+work/
+data/
+dataset/

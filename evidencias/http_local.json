@@ -1,0 +1,24 @@
+{
+  "url": "http://127.0.0.1:49212",
+  "image": "Te-gl_10.jpg",
+  "image_sha256": "5a743e10f894f426ba66ad637f38cd9246dae2ab6c5ad688316df12d45c0c5fc",
+  "requests": 30,
+  "valid": 30,
+  "success_rate": 1.0,
+  "mean_ms": 19.929866666666666,
+  "median_ms": 14.471,
+  "min_ms": 12.121,
+  "max_ms": 35.72,
+  "p95_ms": 33.370400000000004,
+  "first_request_separate": {
+    "timestamp_utc": "2026-12-08T04:13:29.938235+00:00",
+    "status": 200,
+    "elapsed_ms": 126.454,
+    "prediction": "glioma",
+    "error": ""
+  },
+  "first_request_cold_confirmed": false,
+  "predictions": [
+    "glioma"
+  ]
+}

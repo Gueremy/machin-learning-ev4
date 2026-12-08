@@ -1,0 +1,99 @@
+{
+  "matrix": [
+    [
+      304,
+      64,
+      25,
+      7
+    ],
+    [
+      9,
+      375,
+      8,
+      8
+    ],
+    [
+      0,
+      0,
+      400,
+      0
+    ],
+    [
+      1,
+      3,
+      0,
+      396
+    ]
+  ],
+  "accuracy": 0.921875,
+  "demo": {
+    "glioma": {
+      "file": "Testing/glioma/Te-gl_10.jpg",
+      "prediction": {
+        "prediccion": "glioma",
+        "etiqueta": "Glioma",
+        "puntuacion_modelo": 0.9999293088912964,
+        "puntuaciones": {
+          "glioma": 0.9999293088912964,
+          "meningioma": 6.129629764473066e-05,
+          "notumor": 9.391794264956843e-06,
+          "pituitary": 5.641582312421178e-09
+        },
+        "modelo": "E7 ONNX FP32",
+        "version": "1.1.0",
+        "advertencia": "Prototipo académico. No constituye un diagnóstico médico. No utilizar imágenes clínicas personales."
+      }
+    },
+    "meningioma": {
+      "file": "Testing/meningioma/Te-aug-me_1.jpg",
+      "prediction": {
+        "prediccion": "meningioma",
+        "etiqueta": "Meningioma",
+        "puntuacion_modelo": 0.9999796152114868,
+        "puntuaciones": {
+          "glioma": 2.036926343862433e-05,
+          "meningioma": 0.9999796152114868,
+          "notumor": 1.6652794698757134e-08,
+          "pituitary": 2.434338286505522e-09
+        },
+        "modelo": "E7 ONNX FP32",
+        "version": "1.1.0",
+        "advertencia": "Prototipo académico. No constituye un diagnóstico médico. No utilizar imágenes clínicas personales."
+      }
+    },
+    "notumor": {
+      "file": "Testing/notumor/Te-no_1.jpg",
+      "prediction": {
+        "prediccion": "notumor",
+        "etiqueta": "Sin tumor",
+        "puntuacion_modelo": 0.9999818801879883,
+        "puntuaciones": {
+          "glioma": 1.2605946661688443e-15,
+          "meningioma": 1.8150993128074333e-05,
+          "notumor": 0.9999818801879883,
+          "pituitary": 6.423787612952481e-10
+        },
+        "modelo": "E7 ONNX FP32",
+        "version": "1.1.0",
+        "advertencia": "Prototipo académico. No constituye un diagnóstico médico. No utilizar imágenes clínicas personales."
+      }
+    },
+    "pituitary": {
+      "file": "Testing/pituitary/Te-pi_1.jpg",
+      "prediction": {
+        "prediccion": "pituitary",
+        "etiqueta": "Tumor hipofisario",
+        "puntuacion_modelo": 1.0,
+        "puntuaciones": {
+          "glioma": 6.489098147710592e-10,
+          "meningioma": 1.0090526636474806e-08,
+          "notumor": 2.859723905162398e-13,
+          "pituitary": 1.0
+        },
+        "modelo": "E7 ONNX FP32",
+        "version": "1.1.0",
+        "advertencia": "Prototipo académico. No constituye un diagnóstico médico. No utilizar imágenes clínicas personales."
+      }
+    }
+  }
+}

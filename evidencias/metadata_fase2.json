@@ -1,0 +1,62 @@
+{
+  "model_origin": "E7_MobileNetV2.keras",
+  "original_sha256": "e5b920c98aaa92ecf824620acda68bfe4c87e90f8111176d88a88b997221ca14",
+  "dataset": "masoudnickparvar/brain-tumor-mri-dataset",
+  "dataset_path": "/kaggle/input/brain-tumor-mri-dataset",
+  "dataset_manifest_verified": true,
+  "dataset_manifest_sha256": "cdccf67c7e830a9b6640dd57f814573daaeea1e7f7fc260d8768fc48622ea614",
+  "seed": 42,
+  "class_names": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "input_shape": [
+    null,
+    128,
+    128,
+    3
+  ],
+  "input_dtype": "float32",
+  "input_range": [
+    0,
+    255
+  ],
+  "resize": "bilinear",
+  "normalization": "inside model: x/127.5 - 1",
+  "selected_before_test": "ONNX FP32",
+  "selection_reason": "FP32 supera los criterios de validaci\u00f3n y tama\u00f1o.",
+  "test_gate_passed": true,
+  "baseline_accuracy_matches": true,
+  "baseline_confusion_matches": true,
+  "approved_for_next_phase": true,
+  "int8_error": false,
+  "benchmark": {
+    "device": "CPU",
+    "threads": 2,
+    "warmup": 15,
+    "repetitions": 100,
+    "batch_size": 1
+  },
+  "versions": {
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "tf2onnx": "1.17.0",
+    "numpy": "2.4.6"
+  },
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu": "x86_64",
+  "usage": "academic only; not medical diagnosis",
+  "onnx_input_name": "images",
+  "onnx_output_name": "Identity:0",
+  "onnx_input_shape": [
+    "unk__655",
+    128,
+    128,
+    3
+  ],
+  "model_sha256": "9059c1f64a4ce9477aa6180a2ff8fdbac2b0243bda220b189a955687e112317d"
+}

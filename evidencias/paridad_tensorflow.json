@@ -1,0 +1,10 @@
+{
+  "muestras": 100,
+  "muestras_por_clase": 25,
+  "tensorflow": "2.21.0",
+  "max_diferencia_pixel": 0.0,
+  "max_diferencia_puntuacion": 0.0,
+  "coincidencia_clase": 1.0,
+  "desacuerdos": [],
+  "metodo": "tf.io.decode_image RGB + tf.image.resize bilinear frente a preprocess de FastAPI"
+}
