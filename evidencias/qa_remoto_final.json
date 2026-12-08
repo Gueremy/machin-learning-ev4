@@ -1,0 +1,93 @@
+{
+  "timestamp_utc": "2026-12-08T04:58:56.473858+00:00",
+  "url": "https://neuroscan-ai-zvx1.onrender.com",
+  "health": {
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "modelo": "E7 ONNX FP32",
+      "version": "1.1.1",
+      "modelo_sha256": "9059c1f64a4ce9477aa6180a2ff8fdbac2b0243bda220b189a955687e112317d"
+    }
+  },
+  "docs": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "contains_swagger": true
+  },
+  "examples": [
+    {
+      "file": "Te-gl_10.jpg",
+      "sha256": "5a743e10f894f426ba66ad637f38cd9246dae2ab6c5ad688316df12d45c0c5fc",
+      "expected": "glioma",
+      "status": 200,
+      "prediction": "glioma",
+      "max_score_diff": 0.0,
+      "elapsed_ms": 511.881,
+      "passed": true
+    },
+    {
+      "file": "Te-aug-me_1.jpg",
+      "sha256": "19119b197100eb343eef9eb1899e80a111d35b63e51060c53967a54d3bfacfb8",
+      "expected": "meningioma",
+      "status": 200,
+      "prediction": "meningioma",
+      "max_score_diff": 0.0,
+      "elapsed_ms": 285.313,
+      "passed": true
+    },
+    {
+      "file": "Te-no_1.jpg",
+      "sha256": "dc8a25950f072b9830140f60f08958ea8bea1716b96d5f8c7b09017bd4ad67e7",
+      "expected": "notumor",
+      "status": 200,
+      "prediction": "notumor",
+      "max_score_diff": 0.0,
+      "elapsed_ms": 307.488,
+      "passed": true
+    },
+    {
+      "file": "Te-pi_1.jpg",
+      "sha256": "79c20f70982dc8182457e7a5b5de051b0da59bc0277d27acefc06f7079531e2f",
+      "expected": "pituitary",
+      "status": 200,
+      "prediction": "pituitary",
+      "max_score_diff": 0.0,
+      "elapsed_ms": 293.697,
+      "passed": true
+    }
+  ],
+  "invalid": [
+    {
+      "case": "corrupto",
+      "expected_status": 422,
+      "status": 422,
+      "body": {
+        "detail": "Archivo de imagen inválido o corrupto."
+      },
+      "elapsed_ms": 857.045,
+      "passed": true
+    },
+    {
+      "case": "formato",
+      "expected_status": 415,
+      "status": 415,
+      "body": {
+        "detail": "Solo imágenes JPEG o PNG."
+      },
+      "elapsed_ms": 951.744,
+      "passed": true
+    },
+    {
+      "case": "demasiado_grande",
+      "expected_status": 413,
+      "status": 413,
+      "body": {
+        "detail": "Máximo 8 MB."
+      },
+      "elapsed_ms": 1033.654,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

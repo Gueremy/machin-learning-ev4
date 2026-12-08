@@ -4,6 +4,8 @@ Prototipo académico de clasificación de resonancias cerebrales públicas en cu
 
 Repositorio: https://github.com/Gueremy/machin-learning-ev4
 
+[![Pruebas NeuroScan](https://github.com/Gueremy/machin-learning-ev4/actions/workflows/ci.yml/badge.svg)](https://github.com/Gueremy/machin-learning-ev4/actions/workflows/ci.yml) · [Aplicación pública](https://neuroscan-ai-zvx1.onrender.com) · [Swagger](https://neuroscan-ai-zvx1.onrender.com/docs)
+
 ## Resultado comprobado
 
 Se exportó MobileNetV2 E7 de Keras a ONNX FP32 sin volver a entrenar. El modelo real está en `models/modelo.onnx` (SHA-256 `9059c1f64a4ce9477aa6180a2ff8fdbac2b0243bda220b189a955687e112317d`). La elección se hizo con validación antes de consultar el conjunto de prueba. INT8 se descartó por pérdida de calidad.
@@ -67,3 +69,5 @@ El conjunto de prueba contiene 400 imágenes por clase, pero no aporta validaci�
 ## Estructura
 
 `app.py` implementa FastAPI; `static/` contiene la interfaz sin dependencias de frontend; `models/` el binario real; `tests/` las pruebas automatizadas; `scripts/` la reproducción de paridad y benchmark; `evidencias/` métricas, predicciones y muestras; `notebooks/` conserva fases 1, 2 y el trabajo previo; `docs/` contiene materiales académicos.
+
+Para la entrega y defensa, consulte `ESTADO_FINAL_DEL_PROYECTO.md`, `AUDITORIA_100_PUNTOS.md`, `RESULTADOS_DE_PRUEBAS.md`, `docs/GUION_DEFENSA.md` y `docs/PREGUNTAS_Y_RESPUESTAS.md`. Los archivos DOCX, PDF y PPTX se incluyen en `docs/entrega/`.

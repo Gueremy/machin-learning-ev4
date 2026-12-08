@@ -1,0 +1,21 @@
+{
+  "source": "GitHub Actions API and job log",
+  "repository": "Gueremy/machin-learning-ev4",
+  "workflow": "Pruebas NeuroScan",
+  "commit": "d91e82a58a28bdf44c9f96e24291ce76cbdc4ccb",
+  "run_id": 47990425443,
+  "run_url": "https://github.com/Gueremy/machin-learning-ev4/actions/runs/47990425443",
+  "status": "completed",
+  "conclusion": "success",
+  "job_id": 147221078165,
+  "job_name": "pruebas",
+  "python": "3.11",
+  "pytest": {
+    "passed": 21,
+    "failed": 0,
+    "warning": 1,
+    "duration_seconds": 0.57,
+    "log_line": "21 passed, 1 warning in 0.57s"
+  },
+  "warning_note": "Deprecation warning in FastAPI/Starlette TestClient; does not fail tests. The subsequent workflow revision uses actions/checkout@v5 and actions/setup-python@v6 to address the Node 20 annotation."
+}
