@@ -1,0 +1,307 @@
+{
+  "captured_utc": "2026-12-08T04:31:30.913Z",
+  "service": {
+    "id": "srv-dcbo9fcipgvc73fneh0g",
+    "url": "https://neuroscan-ai-zvx1.onrender.com",
+    "repo": "https://github.com/Gueremy/machin-learning-ev4",
+    "branch": "main",
+    "plan": "free",
+    "runtime": "python",
+    "build_command": "pip install -r requirements.txt",
+    "start_command": "uvicorn app:app --host 0.0.0.0 --port $PORT --workers 1",
+    "health_check_path": "/health",
+    "auto_deploy_trigger": "commit"
+  },
+  "deploy": {
+    "id": "dep-dcbodg9ksfps73ccsuvg",
+    "commit": "c643917ab33c5e595ae7efce2838fc97f6d034e9",
+    "trigger": "new_commit",
+    "status": "live",
+    "started_at": "2026-12-08T04:25:37.547473Z",
+    "finished_at": "2026-12-08T04:26:35.519219Z"
+  },
+  "events": [
+    {
+      "type": "deploy_ended",
+      "timestamp": "2026-12-08T04:26:35.656279Z",
+      "details": {
+        "deployId": "dep-dcbodg9ksfps73ccsuvg",
+        "deployStatus": "succeeded",
+        "reason": {},
+        "status": 2
+      }
+    },
+    {
+      "type": "build_ended",
+      "timestamp": "2026-12-08T04:26:03.353774Z",
+      "details": {
+        "buildId": "bld-dcbodg9ksfps73ccsv00",
+        "buildStatus": "succeeded",
+        "reason": {},
+        "status": 2
+      }
+    },
+    {
+      "type": "build_started",
+      "timestamp": "2026-12-08T04:25:37.80098Z",
+      "details": {
+        "buildId": "bld-dcbodg9ksfps73ccsv00",
+        "trigger": {
+          "clearCache": false,
+          "deployedByRender": false,
+          "envUpdated": false,
+          "firstBuild": false,
+          "manual": false,
+          "newCommit": "c643917ab33c5e595ae7efce2838fc97f6d034e9",
+          "rollback": false
+        }
+      }
+    },
+    {
+      "type": "deploy_started",
+      "timestamp": "2026-12-08T04:25:37.786194Z",
+      "details": {
+        "deployId": "dep-dcbodg9ksfps73ccsuvg",
+        "trigger": {
+          "clearCache": false,
+          "deployedByRender": false,
+          "envUpdated": false,
+          "firstBuild": false,
+          "manual": false,
+          "newCommit": "c643917ab33c5e595ae7efce2838fc97f6d034e9",
+          "rollback": false
+        }
+      }
+    }
+  ],
+  "memory": [
+    {
+      "type": "memory_usage",
+      "data": [
+        {
+          "labels": [
+            {
+              "field": "instance",
+              "value": "srv-dcbo9fcipgvc73fneh0g-hf22b"
+            },
+            {
+              "field": "service",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            },
+            {
+              "field": "resource",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            }
+          ],
+          "unit": "bytes",
+          "values": [
+            {
+              "timestamp": "2026-12-08T04:18:00Z",
+              "value": 2596864
+            },
+            {
+              "timestamp": "2026-12-08T04:19:00Z",
+              "value": 151920640
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "instance",
+              "value": "srv-dcbo9fcipgvc73fneh0g-sk48s"
+            },
+            {
+              "field": "service",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            },
+            {
+              "field": "resource",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            }
+          ],
+          "unit": "bytes",
+          "values": [
+            {
+              "timestamp": "2026-12-08T04:20:00Z",
+              "value": 103854080
+            },
+            {
+              "timestamp": "2026-12-08T04:21:00Z",
+              "value": 104816640
+            },
+            {
+              "timestamp": "2026-12-08T04:22:00Z",
+              "value": 104833020
+            },
+            {
+              "timestamp": "2026-12-08T04:23:00Z",
+              "value": 108793860
+            },
+            {
+              "timestamp": "2026-12-08T04:24:00Z",
+              "value": 118632450
+            },
+            {
+              "timestamp": "2026-12-08T04:25:00Z",
+              "value": 118648830
+            },
+            {
+              "timestamp": "2026-12-08T04:26:00Z",
+              "value": 118681600
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "service",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            },
+            {
+              "field": "resource",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            },
+            {
+              "field": "instance",
+              "value": "srv-dcbo9fcipgvc73fneh0g-rxb92"
+            }
+          ],
+          "unit": "bytes",
+          "values": [
+            {
+              "timestamp": "2026-12-08T04:27:00Z",
+              "value": 155824130
+            },
+            {
+              "timestamp": "2026-12-08T04:28:00Z",
+              "value": 155820030
+            },
+            {
+              "timestamp": "2026-12-08T04:29:00Z",
+              "value": 155750400
+            },
+            {
+              "timestamp": "2026-12-08T04:30:00Z",
+              "value": 162701310
+            },
+            {
+              "timestamp": "2026-12-08T04:31:00Z",
+              "value": 176459780
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "memory_limit",
+      "data": [
+        {
+          "labels": [
+            {
+              "field": "service",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            },
+            {
+              "field": "resource",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            },
+            {
+              "field": "instance",
+              "value": "srv-dcbo9fcipgvc73fneh0g-sk48s"
+            }
+          ],
+          "unit": "bytes",
+          "values": [
+            {
+              "timestamp": "2026-12-08T04:21:00Z",
+              "value": 536870900
+            },
+            {
+              "timestamp": "2026-12-08T04:22:00Z",
+              "value": 536870900
+            },
+            {
+              "timestamp": "2026-12-08T04:23:00Z",
+              "value": 536870900
+            },
+            {
+              "timestamp": "2026-12-08T04:24:00Z",
+              "value": 536870900
+            },
+            {
+              "timestamp": "2026-12-08T04:25:00Z",
+              "value": 536870900
+            },
+            {
+              "timestamp": "2026-12-08T04:26:00Z",
+              "value": 536870900
+            },
+            {
+              "timestamp": "2026-12-08T04:27:00Z",
+              "value": 536870900
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "instance",
+              "value": "srv-dcbo9fcipgvc73fneh0g-rxb92"
+            },
+            {
+              "field": "service",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            },
+            {
+              "field": "resource",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            }
+          ],
+          "unit": "bytes",
+          "values": [
+            {
+              "timestamp": "2026-12-08T04:28:00Z",
+              "value": 536870900
+            },
+            {
+              "timestamp": "2026-12-08T04:29:00Z",
+              "value": 536870900
+            },
+            {
+              "timestamp": "2026-12-08T04:30:00Z",
+              "value": 536870900
+            },
+            {
+              "timestamp": "2026-12-08T04:31:00Z",
+              "value": 536870900
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "instance",
+              "value": "srv-dcbo9fcipgvc73fneh0g-hf22b"
+            },
+            {
+              "field": "service",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            },
+            {
+              "field": "resource",
+              "value": "srv-dcbo9fcipgvc73fneh0g"
+            }
+          ],
+          "unit": "bytes",
+          "values": [
+            {
+              "timestamp": "2026-12-08T04:20:00Z",
+              "value": 536870900
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

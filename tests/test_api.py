@@ -90,6 +90,8 @@ def test_frontend(client):
 
 def test_static(client):
     assert client.get('/static/styles.css').status_code==200
+    assert client.get('/favicon.ico').status_code==200
+    assert client.get('/static/favicon.svg').status_code==200
     r=client.get('/static/app.js')
     assert r.status_code==200 and "fetch('/predict'" in r.text
 

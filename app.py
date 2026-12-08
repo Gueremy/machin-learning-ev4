@@ -111,6 +111,10 @@ def create_app(session_factory=load_session):
     def root():
         return FileResponse(ROOT / 'static' / 'index.html', headers={'Cache-Control':'no-cache'})
 
+    @api.get('/favicon.ico', include_in_schema=False)
+    def favicon():
+        return FileResponse(ROOT / 'static' / 'favicon.svg', media_type='image/svg+xml')
+
     @api.get('/info')
     def info():
         return {'proyecto':'NeuroScan AI','documentacion':'/docs','advertencia':DISCLAIMER,'version':VERSION}
