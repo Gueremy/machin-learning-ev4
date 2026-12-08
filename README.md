@@ -54,11 +54,11 @@ python scripts/benchmark_http.py --url https://URL-DEL-SERVICIO --image evidenci
 python scripts/verificar_paridad.py RUTA_AL_ZIP_DEL_DATASET
 ```
 
-`benchmark_http.py` registra 30 solicitudes HTTP válidas como mínimo en CSV y resume media, mediana, mínimo, máximo, P95 y éxito en JSON. La primera solicitud se conserva aparte; no se etiqueta como arranque en frío sin demostrar 15 minutos de inactividad. La medición local usa Uvicorn en un puerto efímero. El dataset completo no se publica en el repositorio; `evidencias/ejemplos/` contiene cuatro imágenes públicas con su procedencia en `validacion_dataset.json`.
+`benchmark_http.py` registra 30 solicitudes HTTP válidas como mínimo en CSV y resume media, mediana, mínimo, máximo, P95 y éxito en JSON. La primera solicitud se conserva aparte; no se etiqueta como arranque en frío sin demostrar 15 minutos de inactividad. La medición local usa Uvicorn en un puerto efímero. `scripts/verificar_remoto.py --url URL` comprueba `/health`, Swagger, cuatro imágenes públicas y tres errores HTTP; además compara las puntuaciones con la referencia local. El dataset completo no se publica en el repositorio; `evidencias/ejemplos/` contiene cuatro imágenes públicas con su procedencia en `validacion_dataset.json`.
 
 ## Despliegue
 
-`render.yaml` propone Web Service Free, rama `main`, Python 3.11.9, un worker, `pip install -r requirements.txt`, `uvicorn app:app --host 0.0.0.0 --port $PORT --workers 1`, comprobación `/health` y despliegue automático. Producción usa ONNX Runtime CPU y no instala TensorFlow ni PyTorch. El plan Free se suspende tras inactividad; conviene abrir la URL antes de la demostración. Consulte `DESPLIEGUE.md` y el estado final en `ESTADO_FINAL_DEL_PROYECTO.md`.
+`render.yaml` propone Web Service Free, rama `main`, Python 3.11.9, un worker, `pip install -r requirements.txt`, `uvicorn app:app --host 0.0.0.0 --port $PORT --workers 1`, comprobación `/health` y despliegue automático. El endpoint `/health` informa la versión y el SHA-256 del modelo verificado al arrancar. Producción usa ONNX Runtime CPU y no instala TensorFlow ni PyTorch. El plan Free se suspende tras inactividad; conviene abrir la URL antes de la demostración. Consulte `DESPLIEGUE.md` y el estado final en `ESTADO_FINAL_DEL_PROYECTO.md`.
 
 ## Límites
 

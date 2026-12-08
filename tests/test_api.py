@@ -24,7 +24,9 @@ def img(fmt='PNG', mode='L'):
     b=BytesIO(); Image.new(mode,(17,31),123).save(b,format=fmt); return b.getvalue()
 
 def test_health(client):
-    assert client.get('/health').json()['status']=='ok'
+    health = client.get('/health').json()
+    assert health['status']=='ok'
+    assert health['modelo_sha256']==SHA256
 
 def test_docs(client):
     assert client.get('/docs').status_code==200
@@ -92,7 +94,7 @@ def test_static(client):
     assert r.status_code==200 and "fetch('/predict'" in r.text
 
 def test_info(client):
-    assert client.get('/info').json()['version']=='1.1.0'
+    assert client.get('/info').json()['version']=='1.1.1'
 
 def test_not_public_model(client):
     assert client.get('/models/modelo.onnx').status_code==404

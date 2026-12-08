@@ -20,7 +20,7 @@ LABELS = ('Glioma', 'Meningioma', 'Sin tumor', 'Tumor hipofisario')
 DISCLAIMER = 'Prototipo académico. No constituye un diagnóstico médico. No utilizar imágenes clínicas personales.'
 MAX_BYTES = 8 * 1024 * 1024
 MAX_PIXELS = 4096 * 4096
-VERSION = '1.1.0'
+VERSION = '1.1.1'
 
 
 def resize_bilinear(rgb):
@@ -119,7 +119,7 @@ def create_app(session_factory=load_session):
     def health(request: Request):
         if getattr(request.app.state,'session',None) is None:
             raise HTTPException(503,'Modelo no disponible.')
-        return {'status':'ok','modelo':'E7 ONNX FP32','version':VERSION}
+        return {'status':'ok','modelo':'E7 ONNX FP32','version':VERSION,'modelo_sha256':SHA256}
 
     @api.post('/predict')
     async def classify(request: Request, file: UploadFile = File(...,description='Imagen pública del dataset, JPEG o PNG; no datos de pacientes.')):

@@ -1,0 +1,24 @@
+{
+  "url": "https://neuroscan-ai-zvx1.onrender.com",
+  "image": "Te-gl_10.jpg",
+  "image_sha256": "5a743e10f894f426ba66ad637f38cd9246dae2ab6c5ad688316df12d45c0c5fc",
+  "requests": 30,
+  "valid": 30,
+  "success_rate": 1.0,
+  "mean_ms": 316.61423333333335,
+  "median_ms": 301.153,
+  "min_ms": 292.286,
+  "max_ms": 525.21,
+  "p95_ms": 398.1724,
+  "first_request_separate": {
+    "timestamp_utc": "2026-12-08T04:21:46.324173+00:00",
+    "status": 200,
+    "elapsed_ms": 429.437,
+    "prediction": "glioma",
+    "error": ""
+  },
+  "first_request_cold_confirmed": false,
+  "predictions": [
+    "glioma"
+  ]
+}
